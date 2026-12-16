@@ -45,13 +45,22 @@
 
 ### **Analysis**
 <p align="center">
-  <code>FEA / FEM</code> &nbsp;·&nbsp; <code>CFD</code> &nbsp;·&nbsp; <code>Structural & Solid Mechanics</code> &nbsp;·&nbsp; <code>Thermal & Multiphysics</code> &nbsp;·&nbsp; <code>SPH Impact Modelling</code> &nbsp;·&nbsp; <code>Composites</code>
+  <img src="https://shields.io" alt="FEA / FEM" />
+  <img src="https://shields.io" alt="CFD" />
+  <img src="https://shields.io" alt="Structural & Solid Mechanics" />
+  <img src="https://shields.io" alt="Thermal & Multiphysics" />
+  <img src="https://shields.io" alt="SPH Impact Modelling" />
+  <img src="https://shields.io" alt="Composites" />
 </p>
 
 ### **Aerospace Operations**
 <p align="center">
-  <code>Aircraft Maintenance</code> &nbsp;·&nbsp; <code>Technical Manual Interpretation</code> &nbsp;·&nbsp; <code>System Troubleshooting</code> &nbsp;·&nbsp; <code>Maintenance Documentation</code>
+  <img src="https://shields.io" alt="Aircraft Maintenance" />
+  <img src="https://shields.io" alt="Technical Manual Interpretation" />
+  <img src="https://shields.io" alt="System Troubleshooting" />
+  <img src="https://shields.io" alt="Maintenance Documentation" />
 </p>
+
 
 ---
 
