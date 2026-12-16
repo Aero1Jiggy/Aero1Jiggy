@@ -30,11 +30,12 @@
 - **Aircraft Maintenance**: Former intern at _DANA Air_, working on wheels, tyres, brakes, DO328 seats and cross feed systems
 - **Freelance Consultant**: Aerospace CAD & FEA, from part files to structured technical deliverables
 - **Team Lead**: Aircraft Conceptual Design team, and two-time course representative (2025, 2026)
+- **Team Lead**: Flly Virtual Airplane testing environment alongside: [Contractor-x](https://github.com/Contractor-x)
 
 
 ---
 
-### **Hangar: CAD, 3D & Simulation**
+### **CAD, 3D & Simulation**
 <p align="center">
   <img src="https://img.shields.io/badge/CATIA%20V5-005386?style=for-the-badge" />
   <img src="https://img.shields.io/badge/ABAQUS%2FCAE-1F4E79?style=for-the-badge" />
@@ -42,36 +43,36 @@
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
 </p>
 
-### **Flight Test: Analysis**
+### **Analysis**
 <p align="center">
   <code>FEA / FEM</code> &nbsp;·&nbsp; <code>CFD</code> &nbsp;·&nbsp; <code>Structural & Solid Mechanics</code> &nbsp;·&nbsp; <code>Thermal & Multiphysics</code> &nbsp;·&nbsp; <code>SPH Impact Modelling</code> &nbsp;·&nbsp; <code>Composites</code>
 </p>
 
-### **Ground Crew: Aerospace Operations**
+### **Aerospace Operations**
 <p align="center">
   <code>Aircraft Maintenance</code> &nbsp;·&nbsp; <code>Technical Manual Interpretation</code> &nbsp;·&nbsp; <code>System Troubleshooting</code> &nbsp;·&nbsp; <code>Maintenance Documentation</code>
 </p>
 
 ---
 
-##  **Mission Log: Highlighted Projects:**
+##  **Highlighted Projects:**
 - **Boeing 737 Birdstrike Impact Analysis**: Wing leading edge built in CATIA V5 and simulated in ABAQUS with an SPH bird projectile, consistent with FAR/CS 25.631 assessment methodology.
 - **Intralaminar Crack Growth in CFRP**: Parametric FEA study of how cohesive damage parameters influence the predicted peak load.
 - **Cessna-172 Wing**: Weight optimization with aerodynamic and structural analysis.
 - **14-Seater Transport Aircraft**: Conceptual design, including engine configuration, design and modelling.
 - **Aircraft Wing Rib Study**: Different rib geometries modelled in CATIA V5 and analysed for stress distribution and structural integrity.
-
+- **Flly**: Simulated Rag-doll experiment for testing virtual planes
 ---
-
+<!--
 ## **Black Box: GitHub Stats & Activity**
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Aero1Jiggy&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com/?user=Aero1Jiggy&theme=tokyonight" alt="GitHub Streaks" />
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aero1Jiggy&layout=compact&theme=tokyonight" alt="Top Languages" /> -->
+  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aero1Jiggy&layout=compact&theme=tokyonight" alt="Top Languages" /> 
 </p>
 
 ---
-
+-->
 ## **Contact Me**
 <p align="center">
   <a href="mailto:joshuajannap007@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
